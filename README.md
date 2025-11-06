@@ -1,7 +1,7 @@
 Demos and Trials
 ================
 
-This repo is a collection of half-baked ideas.
+This repo is a collection of half-baked ideas!
 
 It's a trial setup to see how github works to collect 
 and formulate writings and ramblings on various topics.  
